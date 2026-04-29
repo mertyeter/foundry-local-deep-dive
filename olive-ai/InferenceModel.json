@@ -1,0 +1,23 @@
+{
+  "Name": "gemma-2-2b-it-cpu-int4",
+  "DisplayName": "Gemma 2 2B IT (CPU INT4)",
+  "ModelType": "ONNXGenAI",
+  "ProviderType": "CPUExecutionProvider",
+  "ExecutionProvider": "CPUExecutionProvider",
+  "Device": "CPU",
+  "Precision": "int4",
+  "PromptTemplate": {
+    "system": "\u003C|system|\u003E{Content}\u003C|end|\u003E",
+    "user": "\u003C|user|\u003E{Content}\u003C|end|\u003E",
+    "assistant": "\u003C|assistant|\u003E{Content}\u003C|end|\u003E",
+    "prompt": "\u003C|user|\u003E{Content}\u003C|end|\u003E\u003C|assistant|\u003E"
+  },
+  "Files": {
+    "Model": "model.onnx",
+    "GenAIConfig": "genai_config.json",
+    "Tokenizer": "tokenizer.json"
+  },
+  "Publisher": "google",
+  "License": "gemma",
+  "Version": "1.0.0"
+}
